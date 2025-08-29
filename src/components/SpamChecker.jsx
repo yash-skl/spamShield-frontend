@@ -11,7 +11,7 @@ const SpamChecker = () => {
     setResult(null);
 
     try {
-      const res = await fetch('/api/spamcheck', {
+      const res = await fetch('https://spamshield-backend.onrender.com/api/spamcheck', {
         method: 'POST',
         headers: {
           Accept: 'application/json',
